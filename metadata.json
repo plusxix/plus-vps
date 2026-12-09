@@ -1,0 +1,6 @@
+{
+  "name": "PLUS VPS",
+  "description": "แพลตฟอร์มให้บริการเช่า Cloud VPS ประสิทธิภาพสูง พร้อมระบบจัดการ Proxmox VE API, Wallet และ Dashboard สำหรับลูกค้าและผู้ดูแลระบบ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
